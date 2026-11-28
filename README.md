@@ -1,2 +1,2 @@
 # fsdminiproject
-Grocery Billing System - Java Mini Project
+Grocery Pricing System - Java Mini Project
